@@ -10,8 +10,6 @@ freakybob: prints ascii art of freakybob
 <br>
 update: updates ligmaballs
 <br>
-spkg: opens sugamaPackager (formerly Packing)
-<br>
 ping: pings google.com
 <br>
 buttcalc: calculator
